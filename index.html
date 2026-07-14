@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#143d2a" />
+  <meta name="description" content="مكتبة أفكار محتوى د. وفاء عبدالسلام: موضوعات أسرية وتربوية ودينية بصياغة واضحة ومنظمة." />
+  <title>مكتبة أفكار د. وفاء عبدالسلام</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/wafaa-logo.png" type="image/png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero" aria-labelledby="page-title">
+      <div class="hero__cover" role="img" aria-label="هوية وفاء عبدالسلام">
+        <img src="assets/wafaa-cover.webp" alt="غلاف وفاء عبدالسلام" width="851" height="315" />
+      </div>
+
+      <div class="hero__content">
+        <div class="hero__profile-wrap">
+          <img class="hero__profile" src="assets/wafaa-profile.webp" alt="د. وفاء عبدالسلام" width="1080" height="1080" />
+        </div>
+
+        <div class="hero__copy">
+          <img class="hero__logo" src="assets/wafaa-logo.webp" alt="شعار وفاء عبدالسلام" />
+          <p class="eyebrow">مكتبة المحتوى</p>
+          <h1 id="page-title">أفكار د. وفاء عبدالسلام</h1>
+          <p class="hero__lead">نسخة عمل منظمة تضم الموضوع، نوع المحتوى، تصور السكريبت، والملاحظات الخاصة بكل فكرة.</p>
+          <div class="hero__meta" aria-label="ملخص المحتوى">
+            <span>16 فكرة</span>
+            <span>أسري وتربوي وديني</span>
+            <span>جاهز للاختيار والتطوير</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section-heading" aria-labelledby="topics-title">
+        <p class="eyebrow">بنك الأفكار</p>
+        <h2 id="topics-title">اختار الموضوع وافتح تفاصيله</h2>
+        <p>كل بطاقة فيها أربع خانات فقط: اسم الموضوع، النوع، السكريبت ونسخه، ثم الملاحظات.</p>
+      </section>
+
+      <section id="topics-grid" class="topics-grid" aria-live="polite"></section>
+    </main>
+
+    <footer class="site-footer">
+      <img src="assets/wafaa-logo.webp" alt="وفاء عبدالسلام" />
+      <p>وفاء عبدالسلام — أفكار محتوى بنَفَس إنساني وقيمة واضحة.</p>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true">تم نسخ السكريبت</div>
+
+  <noscript>
+    <div class="noscript">الموقع يحتاج تفعيل JavaScript لعرض بطاقات الأفكار.</div>
+  </noscript>
+</body>
+</html>
